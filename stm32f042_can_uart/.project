@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projectDescription>
+	<name>stm32f042_can_uart</name>
+	<comment>STM32F042 Cube HAL CAN 100 kbit/s and USART1 115200 project</comment>
+	<projects></projects>
+	<buildSpec></buildSpec>
+	<natures></natures>
+</projectDescription>
